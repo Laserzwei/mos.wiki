@@ -2,6 +2,10 @@
 
 Download it [here](https://www.avorion.net/forum/index.php/topic,2685.0.html)
 
+**If you are updating:**
+
+Delete the /mods/mOS/ folder. And make sure server.lua is vanilla.
+
 Put the contents of the /data/ folder, from the zip, into steam/.../Avorion/data/
 
 This should overwrite /scripts/entity/claim.lua
