@@ -2,7 +2,7 @@
 
 After [installing](https://github.com/Laserzwei/mos/wiki/Install-Instructions) every **newly** claimed asteroid will have the option `move Asteroid`. It is only accessable, when you are closer than 15km. When you enter that Menu you will be greeted with the following:
 
-[](https://i.imgur.com/AqfjDZI.png)
+[a](https://i.imgur.com/AqfjDZI.png)
 
 The image was taken from within an alliance ship. The big `Transfer Ownership to you` button will make you the new owner of that asteroid. To do so you need the following permissions: `ManageStations, FoundStations, ModifyCrafts, SpendResources`.  When you own the asteroid you can click the same button, then named `Transfer to Alliance`, and it will belong to your alliance.
 
