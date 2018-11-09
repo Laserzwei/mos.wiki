@@ -18,7 +18,7 @@ Delete the /mods/mOS/ folder. And make sure server.lua is vanilla.
 
 ... with claim.lua:
 
-The mos script requires to be attached to the asteroid. This happens in line 64 (vanilla) **before** `terminate()`.
+The mos script requires to be attached to the asteroid. This happens in line 62 (vanilla) **before** `terminate()`.
 
 Add:
 ```LUA
