@@ -18,11 +18,11 @@ The cost in Credits for every asteroid-movement.
 
 config.CALLDISTANCE = 1500
 
-Distance from which you can start opening the menu. Multiply by 10 to get the amount in km.
+Distance from which you can start opening the menu. Divide by 100 to get the amount in km.
 
 config.MAXDISPERSION = 4000
 
-Distance on every Axis, +/-, in which the asteroid may appear in the target sector.
+Distance on every Axis, +/-, in which the asteroid may appear in the target sector. Again: Divide by 100 to get the amount in km.
 
 config.MAXTRANSFERRANGE = 1000
 
